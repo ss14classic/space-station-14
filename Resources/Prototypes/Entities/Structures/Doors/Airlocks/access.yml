@@ -935,7 +935,8 @@
   id: AirlockMaintSprite
   components:
   - type: Sprite
-    sprite: Structures/Doors/Airlocks/Standard/airlock-maints.rsi
+  # Classic: Respritening renamed.
+    sprite: Structures/Doors/Airlocks/Standard/maint.rsi
 
 - type: entity
   parent: [AirlockMaintSprite, AirlockSalvageLocked]
