@@ -4,7 +4,7 @@
 <img alt="Space Station 14 Classic" src="https://files.catbox.moe/wlsfcn.png">  
 </div>
 
-This is the repository for Space Station 14 Classic. A fork of the **stable** (2026-10-26) branch of upstream [Space Station 14](https://github.com/space-wizards/space-station-14) that retains the classic textures we all know and love in favour of the so called "Respritening".
+This is the repository for Space Station 14 Classic. A fork of the **stable** (2026-11-29) branch of upstream [Space Station 14](https://github.com/space-wizards/space-station-14) that retains the classic textures we all know and love in favour of the so called "Respritening".
 
 This point of this repository is to give downstream maintainers an alternative to rebase onto if they do not want to update their existing codebase and maps to use the new sprites, but still want to use the latest Wizden features.
 
