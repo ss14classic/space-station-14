@@ -728,11 +728,18 @@
   targetNode: solidSecretDoor
   placementMode: SnapgridCenter
 
+# Classic: Removed.
+#- type: construction
+#  parent: BaseStructureFullTileDirectional
+#  id: EnergyGate
+#  graph: EnergyGate
+#  targetNode: energyGate
+# Classic: Readded turnstiles.
 - type: construction
   parent: BaseStructureFullTileDirectional
-  id: EnergyGate
-  graph: EnergyGate
-  targetNode: energyGate
+  id: Turnstile
+  graph: Turnstile
+  targetNode: turnstile
 
 - type: construction
   parent: BaseStructureFullTileDirectional

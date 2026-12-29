@@ -990,9 +990,9 @@ CrateEngineeringThruster: CrateSpaceThruster
 #IronsandStep: null # Classic: Removed.
 
 # 2026-07-27
-TurnstileGenpopEnter: EnergyGateGenpopEnter
-TurnstileGenpopLeave: EnergyGateGenpopLeave
-Turnstile: EnergyGate
+#TurnstileGenpopEnter: EnergyGateGenpopEnter # Classic: Readded turnstiles.
+#TurnstileGenpopLeave: EnergyGateGenpopLeave # Classic: Readded turnstiles.
+#Turnstile: EnergyGate # Classic: Readded turnstiles.
 #MetalDoor: SilverDoor # Classic: Removed.
 # Classic: Removed.
 #MiningWindow: ReinforcedWindow 
@@ -1217,3 +1217,8 @@ AirlockStandardGlass: AirlockGlass
 
 # 2026-10-30
 PlushieArachind: PlushieArachnid
+# Classic: Readded turnstiles, energy gates map back to them.
+EnergyGate: Turnstile
+EnergyGateGenpopEnter: TurnstileGenpopEnter
+EnergyGateGenpopLeave: TurnstileGenpopLeave
+EnergyGateAirtight: TurnstileAirtight
