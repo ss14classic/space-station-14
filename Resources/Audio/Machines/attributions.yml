@@ -224,3 +224,7 @@
   license: "CC-BY-3.0"
   copyright: "Created by Tomlija, converted to OGG and modified by themias."
   source: "https://freesound.org/people/Tomlija/sounds/99565/"
+- files: ["turnstile.ogg", "turnstile_airtight.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Created by rabberdasher"
+  source: "NA"
